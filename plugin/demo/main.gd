@@ -6,6 +6,7 @@ extends Control
 @onready var open_url_btn = $OpenUrl
 @onready var intent_data = $IntentData
 
+
 func _ready() -> void:
 	Applinks.data_received.connect(_on_applinks_data_received)
 	open_url_btn.text = scheme + "://" + host
